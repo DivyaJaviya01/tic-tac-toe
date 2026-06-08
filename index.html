@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-overlay"></div>
+
+    <!-- MAIN MENU -->
+    <div id="main-menu" class="screen">
+
+        <h1 class="game-title">TACTIX</h1>
+
+        <button id="play-btn" class="menu-btn">
+            PLAY
+        </button>
+
+    </div>
+
+    <!-- MODE MENU -->
+    <div id="mode-menu" class="screen hidden">
+
+        <h1 class="game-title">TACTIX</h1>
+
+        <div class="menu-buttons">
+
+            <button id="play-ai-btn" class="menu-btn">
+                HUMAN VS AI
+            </button>
+
+            <button id="play-human-btn" class="menu-btn">
+                HUMAN VS HUMAN
+            </button>
+
+            <button id="menu-back-btn" class="menu-btn">
+                BACK
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="game-screen" class="screen hidden">
+
+        <div class="game-container">
+
+            <!-- LEFT SIDEBAR - STATS -->
+            <div class="stats-sidebar">
+
+                <div class="stats">
+
+                    <h2>STATISTICS</h2>
+
+                    <div class="stat-item">
+                        <span class="stat-label">Wins</span>
+                        <span class="stat-value" id="wins-count">0</span>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-label">Losses</span>
+                        <span class="stat-value" id="losses-count">0</span>
+                    </div>
+
+                    <div class="stat-item">
+                        <span class="stat-label">Draws</span>
+                        <span class="stat-value" id="draws-count">0</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT SIDE - GAME CONTENT -->
+            <div class="game-content">
+
+                <div class="top-bar">
+
+                    <button id="back-btn" class="game-btn">
+                        ← Menu
+                    </button>
+
+                    <select id="difficulty" class="difficulty-select">
+                        <option value="easy">Easy</option>
+                        <option value="medium">Medium</option>
+                        <option value="hard" selected>Hard</option>
+                    </select>
+
+                </div>
+
+                <p id="status">Current Player: X</p>
+
+                <div class="board">
+
+                    <div class="cell" data-index="0"></div>
+                    <div class="cell" data-index="1"></div>
+                    <div class="cell" data-index="2"></div>
+
+                    <div class="cell" data-index="3"></div>
+                    <div class="cell" data-index="4"></div>
+                    <div class="cell" data-index="5"></div>
+
+                    <div class="cell" data-index="6"></div>
+                    <div class="cell" data-index="7"></div>
+                    <div class="cell" data-index="8"></div>
+
+                </div>
+
+                <button id="reset-btn" class="reset-btn">
+                    Reset Game
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

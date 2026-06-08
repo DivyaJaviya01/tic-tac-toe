@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if you add npm later)
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
